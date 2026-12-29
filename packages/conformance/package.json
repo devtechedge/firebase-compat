@@ -9,7 +9,7 @@
     "test": "node src/run.mjs --self-check"
   },
   "dependencies": {
-    "firebase": "13.1.0"
+    "firebase": "13.5.1"
   },
   "devDependencies": {
     "@firebase-compat/server": "workspace:^"
